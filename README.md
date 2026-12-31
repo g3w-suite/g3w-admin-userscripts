@@ -2,7 +2,7 @@
 
 [![PyPI version](https://img.shields.io/pypi/v/g3w-admin-userscripts)](https://pypi.org/project/g3w-admin-userscripts/)
 
-Easily inject custom JavaScript, CSS and HTML snippets into your WebGis.
+Easily inject custom JS, CSS and HTML snippets into your WebGIS.
 
 ## Installation
 

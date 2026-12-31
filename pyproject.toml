@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "g3w-admin-userscripts"
 dynamic = ["version"]
-description = "User scripts plugin for G3W-ADMIN"
+description = "Easily inject custom JS, CSS and HTML snippets into your WebGIS"
 readme = "README.md"
 license = { text = "Mozilla Public License 2.0 (MPL 2.0)" }
 dependencies = ["beautifulsoup4", "PyYAML"]
