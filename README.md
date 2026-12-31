@@ -4,6 +4,11 @@
 
 Easily inject custom JS, CSS and HTML snippets into your WebGIS.
 
+
+![image](https://github.com/user-attachments/assets/63890c04-c606-447c-9973-9a78a7af4f00)
+
+![image](https://github.com/user-attachments/assets/4a6a6d11-633e-40a7-9be6-eb741b652a29)
+
 ## Installation
 
 Install it from PyPI:
