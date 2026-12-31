@@ -2,3 +2,4 @@ include README.md LICENSE
 recursive-include userscripts/fixtures *.yaml
 recursive-include userscripts/static *
 recursive-include userscripts/templates *
+prune userscripts/tests
