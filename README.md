@@ -1,4 +1,4 @@
-# G3W-ADMIN-USER-SCRIPTS
+# G3W-ADMIN-USERSCRIPTS
 
 [![PyPI version](https://img.shields.io/pypi/v/g3w-admin-userscripts)](https://pypi.org/project/g3w-admin-userscripts/)
 
